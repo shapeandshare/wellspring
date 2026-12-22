@@ -79,7 +79,7 @@ mdurl==0.1.2
 metaflow==2.19.39
 miniaudio==1.71
 mlflow==3.16.1
-mlflow-skinny==3.16.1
+mlflow-skinny==3.18.0
 mlflow-tracing==3.16.1
 mlx==0.32.2
 mlx-audio==0.5.6
